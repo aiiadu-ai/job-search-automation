@@ -434,7 +434,7 @@
       "credentials": {
         "telegramApi": {
           "id": "",
-          "name": "TapokForEveryday_bot"
+          "name": "Telegram Bot"
         }
       },
       "webhookId": "21693bda-f528-45f6-8106-d947d02f241f"
@@ -1190,7 +1190,7 @@
         "credentials": {
           "telegramApi": {
             "id": "",
-            "name": "TapokForEveryday_bot"
+            "name": "Telegram Bot"
           }
         },
         "webhookId": "21693bda-f528-45f6-8106-d947d02f241f"
@@ -1511,7 +1511,7 @@
         "description": "Зберігає картку в таблицю й надсилає в Тапок з кнопками Зробити чернетку / Пропустити"
       }
     ],
-    "authors": "Anastasiia Ukrainska (via MCP)",
+    "authors": "Anastasiia Ukrainska",
     "name": "Clean title: strip (Direct message)",
     "description": "Updated nodes: Build cards",
     "autosaved": false,

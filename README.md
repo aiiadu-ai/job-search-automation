@@ -43,4 +43,4 @@ n8n (Gmail, Data Tables, AI Agent, Telegram, Webhooks) · Google Gemini · Claud
 4. On a server with Claude Code: copy `server/`, add your own facts file and photo, create `.env`, run `./run.sh --dry-run`, then add the cron line.
 
 ---
-Built by Anastasiia Ukrainska · [Portfolio](https://app.notion.com/p/Anastasiia-Ukrainska-AI-Automator-3c61a7c286c881c7b3f0e59620343c67)
+Built by Anastasiia Ukrainska · [Portfolio](https://sustaining-grain-2ce.notion.site/Portfolio-3c61a7c286c881c7b3f0e59620343c67)

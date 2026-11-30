@@ -28,7 +28,7 @@
       "credentials": {
         "telegramApi": {
           "id": "",
-          "name": "TapokForEveryday_bot"
+          "name": "Telegram Bot"
         }
       },
       "webhookId": "f8ecbbe4-c9db-4391-a540-935d476d1d99"
@@ -116,7 +116,7 @@
       "credentials": {
         "telegramApi": {
           "id": "",
-          "name": "TapokForEveryday_bot"
+          "name": "Telegram Bot"
         }
       },
       "webhookId": "c6bc7c96-1d33-4991-8a70-ca2d703c7537"
@@ -146,7 +146,7 @@
       "credentials": {
         "telegramApi": {
           "id": "",
-          "name": "TapokForEveryday_bot"
+          "name": "Telegram Bot"
         }
       },
       "webhookId": "bdc5393f-fdab-4c5e-a0e5-35a4b16d196e"
@@ -227,7 +227,7 @@
         "credentials": {
           "telegramApi": {
             "id": "",
-            "name": "TapokForEveryday_bot"
+            "name": "Telegram Bot"
           }
         },
         "webhookId": "f8ecbbe4-c9db-4391-a540-935d476d1d99"
@@ -315,7 +315,7 @@
         "credentials": {
           "telegramApi": {
             "id": "",
-            "name": "TapokForEveryday_bot"
+            "name": "Telegram Bot"
           }
         },
         "webhookId": "c6bc7c96-1d33-4991-8a70-ca2d703c7537"
@@ -345,7 +345,7 @@
         "credentials": {
           "telegramApi": {
             "id": "",
-            "name": "TapokForEveryday_bot"
+            "name": "Telegram Bot"
           }
         },
         "webhookId": "bdc5393f-fdab-4c5e-a0e5-35a4b16d196e"
@@ -398,7 +398,7 @@
       }
     },
     "nodeGroups": [],
-    "authors": "Anastasiia Ukrainska (via MCP)",
+    "authors": "Anastasiia Ukrainska",
     "name": "Initial: draft/skip buttons handler",
     "description": "Created with 5 nodes: Button click, Parse click, Set status, Answer click, Update card",
     "autosaved": false,

@@ -4,3 +4,6 @@ photo.jpg
 *.log
 out/
 state/
+
+# Claude Code instructions (personal, not published)
+CLAUDE.md

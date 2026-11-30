@@ -693,7 +693,7 @@
         "description": "Прибирає дублі й те, що вже є в таблиці job_vacancies, зберігає зі статусом new"
       }
     ],
-    "authors": "Anastasiia Ukrainska (via MCP)",
+    "authors": "Anastasiia Ukrainska",
     "name": "Фильтр служебных писем (коды, подтверждения)",
     "description": "Updated nodes: Classify emails",
     "autosaved": false,
