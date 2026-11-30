@@ -26,6 +26,14 @@ flowchart LR
 4. **Generate** (`server/run.sh`) — on weekdays at 09:00 my Linux server pulls the queue from `jobs-api`, asks Claude Code to tailor resume content and a cover letter strictly from a facts file, renders the HTML template to a one-page PDF with headless Chromium (with an overflow check), and posts the result back.
 5. **Deliver** (`jobs-api`, 11 nodes) — n8n creates a Gmail draft with the PDF attached and sends the PDF + letter to Telegram. For Djinni chats (no email) it sends a chat link instead.
 
+## What it looks like
+Real output from the pipeline (Telegram, in Ukrainian): a digest card with the vacancy summary, and the message after the tailored resume draft is ready.
+
+<p>
+  <img src="docs/digest-card.png" alt="Telegram digest card for a vacancy" width="380">
+  <img src="docs/draft-ready.png" alt="Telegram message: resume draft ready" width="380">
+</p>
+
 ## Notable details
 - **Facts-only generation:** the model may rephrase and reorder, but never invent experience, numbers or tools.
 - **Cover letter language = vacancy language**; recruiter-first messages get context-aware openers; Djinni replies are short chat messages.
