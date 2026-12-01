@@ -42,7 +42,7 @@ Real output from the pipeline (Telegram, in Ukrainian): a digest card with the v
 - **Dry-run mode** (`./run.sh --dry-run`) for safe testing.
 
 ## Stack
-n8n (Gmail, Data Tables, AI Agent, Telegram, Webhooks) · Google Gemini · Claude Code (`claude -p`) · Bash · headless Chromium · Hetzner Linux server · cron
+n8n (Gmail, Data Tables, AI Agent, Telegram, Webhooks) · Google Gemini · Claude Code (`claude -p`) · Bash · headless Chromium · Linux server · cron
 
 ## Setup
 1. Import `workflows/*.json` into n8n, connect your own Gmail / Telegram / Gemini credentials.
