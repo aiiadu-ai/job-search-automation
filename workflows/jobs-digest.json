@@ -133,7 +133,7 @@
       ],
       "parameters": {
         "schemaType": "fromJson",
-        "jsonSchemaExample": "{\n  \"vacancies\": [\n    {\n      \"fit\": \"green\",\n      \"title\": \"AI Automation Specialist\",\n      \"company\": \"Supplax\",\n      \"wants\": \"n8n, інтеграції CRM, AI-агенти, англійська B1+\",\n      \"offers\": \"remote, українська команда\",\n      \"why\": \"n8n і AI-автоматизації — це твій профіль\",\n      \"tip\": \"Підсвіти кейс з аналітикою дзвінків (n8n + AssemblyAI)\",\n      \"link\": \"\",\n      \"recruiter_email\": \"\"\n    }\n  ]\n}"
+        "jsonSchemaExample": "{\n  \"vacancies\": [\n    {\n      \"fit\": \"green\",\n      \"title\": \"AI Automation Specialist\",\n      \"company\": \"Example Co\",\n      \"wants\": \"n8n, інтеграції CRM, AI-агенти, англійська B1+\",\n      \"offers\": \"remote, українська команда\",\n      \"why\": \"n8n і AI-автоматизації — це твій профіль\",\n      \"tip\": \"Підсвіти кейс з аналітикою дзвінків (n8n + AssemblyAI)\",\n      \"link\": \"\",\n      \"recruiter_email\": \"\"\n    }\n  ]\n}"
       }
     },
     {
@@ -889,7 +889,7 @@
         ],
         "parameters": {
           "schemaType": "fromJson",
-          "jsonSchemaExample": "{\n  \"vacancies\": [\n    {\n      \"fit\": \"green\",\n      \"title\": \"AI Automation Specialist\",\n      \"company\": \"Supplax\",\n      \"wants\": \"n8n, інтеграції CRM, AI-агенти, англійська B1+\",\n      \"offers\": \"remote, українська команда\",\n      \"why\": \"n8n і AI-автоматизації — це твій профіль\",\n      \"tip\": \"Підсвіти кейс з аналітикою дзвінків (n8n + AssemblyAI)\",\n      \"link\": \"\",\n      \"recruiter_email\": \"\"\n    }\n  ]\n}"
+          "jsonSchemaExample": "{\n  \"vacancies\": [\n    {\n      \"fit\": \"green\",\n      \"title\": \"AI Automation Specialist\",\n      \"company\": \"Example Co\",\n      \"wants\": \"n8n, інтеграції CRM, AI-агенти, англійська B1+\",\n      \"offers\": \"remote, українська команда\",\n      \"why\": \"n8n і AI-автоматизації — це твій профіль\",\n      \"tip\": \"Підсвіти кейс з аналітикою дзвінків (n8n + AssemblyAI)\",\n      \"link\": \"\",\n      \"recruiter_email\": \"\"\n    }\n  ]\n}"
         }
       },
       {
