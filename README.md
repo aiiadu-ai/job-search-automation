@@ -23,7 +23,12 @@ flowchart LR
 1. **Collect** (`jobs-collect`, 6 nodes) — every morning reads the job mailbox, classifies emails (direct recruiter message / vacancy / newsletter), skips service mail, dedupes and stores them in an n8n Data Table.
 2. **Screen** (`jobs-digest`, 14 nodes) — every Friday a code pre-filter drops obvious junk (confirmation codes, count-only newsletters) to save AI quota, then Gemini rates each vacancy against my profile: 🟢 fits, 🟡 partly fits, 🔴 skip. Fits become Telegram cards: what they want, what they offer, why it fits, an application tip, link.
 3. **Decide** (`jobs-buttons`, 5 nodes) — each card has **✉️ Make a draft** / **❌ Skip**. The tap updates the row status and edits the card.
-4. **Generate** (`server/run.sh`) — on weekdays at 09:00 my Linux server pulls the queue from `jobs-api`, asks Claude Code to tailor resume content and a cover letter strictly from a facts file, renders the HTML template to a one-page PDF with headless Chromium (with an overflow check), and posts the result back.
+4. **Generate** (`server/run.sh`) — on weekdays at 09:00 my Linux server pulls the queue from `jobs-api` (including the screening `card` and the company `about` text) and runs three separate `claude -p` calls per vacancy:
+   - **Message:** a short cover message (~90 words for email) in the vacancy language. It uses only the vacancy data and a facts file, mentions one matching project, and ends with a request for a short call. If `about` is empty or "not found", it writes about the vacancy only, with no invented praise for the company.
+   - **Resume:** the same template and design every time. Only the order and emphasis change: which projects and skills go first, plus a 2-3 line summary. Adding skills, projects, numbers, dates or employers that are not in the facts file is forbidden. The HTML is rendered to a one-page PDF with headless Chromium (with an overflow check).
+   - **Fact check:** a separate call compares every claim in the message and resume with the facts file and the vacancy text, and code checks that every number exists in the sources. Anything unconfirmed puts `[ПЕРЕВІР]` ("check") at the start of the draft subject and is listed in the run log.
+
+   The result is posted back to n8n. Nothing is ever sent automatically.
 5. **Deliver** (`jobs-api`, 11 nodes) — n8n creates a Gmail draft with the PDF attached and sends the PDF + letter to Telegram. For Djinni chats (no email) it sends a chat link instead.
 
 ## What it looks like
@@ -35,11 +40,11 @@ Real output from the pipeline (Telegram, in Ukrainian): a digest card with the v
 </p>
 
 ## Notable details
-- **Facts-only generation:** the model may rephrase and reorder, but never invent experience, numbers or tools.
+- **Facts-only generation:** the model may rephrase and reorder, but never invent experience, numbers or tools, and a second call checks it.
 - **Cover letter language = vacancy language**; recruiter-first messages get context-aware openers; Djinni replies are short chat messages.
 - **Rate-limit aware:** junk is filtered in code before the free-tier LLM sees it.
 - **No inbound ports on the server:** it only makes outbound calls to n8n webhooks, authenticated with a shared header key.
-- **Dry-run mode** (`./run.sh --dry-run`) for safe testing.
+- **Dry-run mode** (`./run.sh --dry-run`) for safe testing; `tests/run-test.sh` runs it end to end against a mock n8n with sample data and no real secrets.
 
 ## Stack
 n8n (Gmail, Data Tables, AI Agent, Telegram, Webhooks) · Google Gemini · Claude Code (`claude -p`) · Bash · headless Chromium · Linux server · cron
